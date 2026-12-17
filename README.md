@@ -4,7 +4,7 @@ I built a touchless fortune teller. I wanted to keep the surprise of drawing a t
 
 <img src="media/demo.gif" width="300" alt="I hover my hand above my printed Oracle and receive Patience on the front screen."> <img src="media/front.jpg" width="352" alt="I placed the portrait display under the gold moon.">
 
-[My demo video](https://siennaberreby.github.io/the-magic-oracle/media/oracle.mp4) · [My final sketch](firmware/MagicOracle/MagicOracle.ino) · [My print files](cad)
+[My design process](https://grey-lamb-62a.notion.site/The-Magic-Oracle-439140829f6881b9887fc2f479fd154b) · [My demo video](https://siennaberreby.github.io/the-magic-oracle/media/oracle.mp4) · [My final sketch](firmware/MagicOracle/MagicOracle.ino) · [My print files](cad)
 
 ## What I used
 
