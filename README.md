@@ -1,6 +1,6 @@
 # The Magic Oracle
 
-I built a touchless fortune teller for Creative Embedded Systems at Barnard. I wanted to keep the surprise of drawing a tarot card while giving the person doing the reading a say in the outcome. I use three seconds of hand movement to choose a theme and draw one of four messages from that theme.
+I built a touchless fortune teller. I wanted to keep the surprise of drawing a tarot card while giving the person doing the reading a say in the outcome. I use three seconds of hand movement to choose a theme and draw one of four messages from that theme.
 
 <img src="media/demo.gif" width="300" alt="I hover my hand above my printed Oracle and receive Patience on the front screen."> <img src="media/front.jpg" width="352" alt="I placed the portrait display under the gold moon.">
 
