@@ -8,8 +8,8 @@ I built a touchless fortune teller. I wanted to keep the surprise of drawing a t
 
 ## What I used
 
-- One original LILYGO TTGO T-Display ESP32 with the built-in 135 × 240 ST7789 display and headers. I used the original board rather than the S3.
-- One HC-SR04 ultrasonic sensor, one full-size 830-point breadboard, one 3.3 kΩ resistor and one 5.6 kΩ resistor.
+- One original LILYGO TTGO T-Display ESP32. 
+- One HC-SR04 ultrasonic sensor, one breadboard, one 3.3 kΩ resistor and one 5.6 kΩ resistor.
 - Female-to-male and male-to-male jumpers, a USB-C data cable and a computer for programming.
 - A 3D printer, red filament, tape and gold decorations. I used Onshape for the enclosure and Bambu Studio for slicing.
 
